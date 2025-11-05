@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "opensearch-mcp-server": {
+      "command": "uvx",
+      "args": ["opensearch-mcp-server-py",
+        "--config", "config.yml"
+      ],
+      "env": {
+        "OPENSEARCH_URL": "http://localhost:9200",
+        "OPENSEARCH_NO_AUTH": "true",
+        "INDEX_NAME": "opensearch_dashboards_sample_data_ecommerce"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+version: "1.0"
+description: "OpenSearch cluster configurations"
+
+clusters:
+  # Cluster name: "local-dev" - used as opensearch_cluster_name parameter in tool calls
+  local-dev:
+    opensearch_url: "http://localhost:9200"
+    opensearch_no_auth: true
+    index_name: "opensearch_dashboards_sample_data_ecommerce"
